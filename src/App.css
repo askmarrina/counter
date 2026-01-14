@@ -1,0 +1,120 @@
+.App {
+    display: flex;
+    gap: 70px;
+
+}
+
+.whole-counter {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #42428c;
+    border-radius: 10px;
+    width: 310px;
+    padding: 20px 20px;
+    gap: 20px;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 310px;
+    border: 2px solid #42428c;
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #42428c;
+    border-radius: 5px;
+    heigth: 60px;
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.button {
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    width: 60px;
+    height: 30px;
+    /*color: #01011a;*/
+    color: white;
+    background-color: #42428c;
+}
+
+.button:active {
+    transform: scale(0.9);
+}
+
+.numbers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    height: 130px;
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #42428c;
+    padding: 10px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    height: 130px;
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #42428c;
+    padding: 5px 10px;
+
+}
+
+.input-line {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+label {
+    font-size: 20px;
+    color: white;
+}
+
+
+.input {
+    text-align: center;
+    width: 100px;
+    height: 25px;
+    font-size: 20px;
+    color: #01011a;
+    font-weight: bold;
+    border: 2px solid #42428c;
+    border-radius: 5px;
+    outline: none;
+}
+
+.input-error {
+    text-align: center;
+    width: 100px;
+    height: 25px;
+    font-size: 20px;
+    color: #272727;
+    font-weight: bold;
+    /*background-color: #f36666;*/
+    border: 2px solid #f40d32;
+    border-radius: 5px;
+    outline: none;
+}
